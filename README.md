@@ -29,9 +29,9 @@ A hardware-accelerated media player built with FFmpeg, OpenGL, Dear ImGui, and m
 4. Configure and build:
 
 ```powershell
-cmake -B build -G "Visual Studio 17 2022" -DFFMPEG_ROOT="C:\ffmpeg"
+cmake -B build -G "Visual Studio 17 2022"
 # or for VS 2026:
-cmake -B build -G "Visual Studio 18 2026" -DFFMPEG_ROOT="C:\ffmpeg"
+cmake -B build -G "Visual Studio 18 2026"
 
 cmake --build build --config Release --parallel
 cmake --build build --config Debug --parallel
