@@ -1,0 +1,5 @@
+build/
+xbuild/
+
+.DS_Store
+.vs/
