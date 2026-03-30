@@ -114,5 +114,5 @@ cmake --build build --parallel
 
 | CMake Variable | Default | Description |
 |---|---|---|
-| `FFMPEG_ROOT` | _(empty)_ | Path to FFmpeg installation prefix (Windows / custom prefix) |
+| `FFMPEG_ROOT` | lidffmpeg root | Path to FFmpeg installation prefix (Windows / custom prefix) |
 | `CMAKE_BUILD_TYPE` | `Debug` | `Debug` \| `Release` \| `RelWithDebInfo` \| `MinSizeRel` |
